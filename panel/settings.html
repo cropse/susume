@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Susume 設定</title>
+    <style>
+      body { margin: 0; }
+      main { max-width: 34rem; margin: 0 auto; padding: .8rem; }
+      h1 { font-size: 1.15rem; margin: 0; }
+      p { margin: .25rem 0 .8rem; color: var(--oc-muted, currentColor); }
+      #settings-form, #provider-fields { display: grid; gap: .65rem; min-width: 0; }
+      #provider-fields:empty { display: none; }
+      label { display: grid; gap: .2rem; }
+      .clear-key { display: flex; align-items: center; gap: .35rem; }
+      input, select { box-sizing: border-box; min-width: 0; width: 100%; font: inherit; color: inherit; background: var(--oc-elevated, Canvas); border: 1px solid var(--oc-border, #75757599); border-radius: var(--oc-radius, .4rem); padding: .35rem .5rem; }
+      .clear-key input { width: auto; accent-color: var(--oc-primary, Highlight); }
+      :focus-visible { outline: 2px solid var(--oc-focus, Highlight); outline-offset: 2px; }
+      #settings-footer { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+      #settings-message { color: var(--oc-muted, currentColor); overflow-wrap: anywhere; }
+      #settings-message[data-error="true"] { color: var(--oc-error-text, currentColor); }
+      [hidden] { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Susume 設定</h1>
+      <p>設定判定來源。個別對話的自動驗收和重播在 Work Status。</p>
+      <form id="settings-form" autocomplete="off">
+        <div>
+          <label for="provider-choice">判定來源</label>
+          <select id="provider-choice" disabled>
+            <option value="openrouter">OpenRouter</option>
+            <option value="typesafe">TypeSafe</option>
+            <option value="zen">OpenCode Zen</option>
+            <option value="custom">自訂 System One</option>
+          </select>
+        </div>
+        <div id="provider-fields"></div>
+        <label>每則要求的續跑上限
+          <input id="continuation-limit" type="number" min="1" max="20" required value="3" disabled>
+        </label>
+        <div id="settings-footer">
+          <span id="save-settings"></span>
+          <button id="reload-settings" type="button" hidden>重新載入</button>
+          <small id="settings-message" role="status"></small>
+        </div>
+      </form>
+    </main>
+    <script src="./settings.js"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "susume",
+  "version": "0.5.1",
+  "type": "module",
+  "private": true,
+  "openchamber": {
+    "apiVersion": 1,
+    "engines": { "openchamber": ">=2.8.0" },
+    "id": "susume",
+    "name": "Susume",
+    "icon": "checkbox-circle",
+    "contributes": {
+      "panel": { "entry": "panel/settings.html", "mobile": true },
+      "statusSection": { "entry": "panel/index.html", "title": "Susume", "height": 110 },
+      "service": { "entry": "service/main.js", "runtime": "host", "provides": ["opencode"] },
+      "sessionControl": {},
+      "sessionEvents": { "events": ["turn-finished", "turn-failed", "question-asked", "permission-asked"] }
+    }
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@openchamber/sdk": "2.8.0"
+  }
+}

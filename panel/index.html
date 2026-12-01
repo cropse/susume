@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Susume</title>
+    <style>
+      body { margin: 0; }
+      main { display: grid; gap: .45rem; padding: .35rem .5rem; }
+      #destination { overflow-wrap: anywhere; }
+      #replay-diagnostics { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 0.85rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div id="destination" aria-live="polite"></div>
+      <div id="toggle"></div>
+      <div id="details" aria-live="polite"></div>
+      <div id="replay"></div>
+      <div id="replay-result" aria-live="polite"></div>
+      <div id="replay-diagnostics" aria-live="polite"></div>
+    </main>
+    <script src="./main.js"></script>
+  </body>
+</html>
