@@ -2,6 +2,8 @@
 
 繁體中文 | [English](README.en.md)
 
+![Susume 封面：艾爾文喊著「My soldiers, rage!」](docs/cover.jpg)
+
 Susume 是 OpenChamber 的 Work Status 擴充套件。Agent 結束一輪後，Susume 用 Jev 檢查最終回覆是否明確留下未完成的工作；如果可以繼續，不需要使用者介入，就提醒原 Agent 續跑。
 
 它只根據回覆做判定，不讀取或更新 TODO，也不驗證檔案、命令或其他外部成果。

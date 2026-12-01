@@ -33,7 +33,6 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 # Finder (MacOS) folder config
 .DS_Store
 
-# Local-only development notes and artwork
+# Local-only development notes
 /docs/superpowers/
-/docs/cover.jpg
 /0

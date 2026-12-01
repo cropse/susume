@@ -2,6 +2,8 @@
 
 [繁體中文](README.md) | English
 
+![Susume cover: Erwin shouting “My soldiers, rage!”](docs/cover.jpg)
+
 Susume is a Work Status extension for OpenChamber. After an agent finishes a turn, Susume uses Jev to check whether the final reply explicitly leaves work unfinished. If the agent can continue without user input, Susume prompts the same agent to resume.
 
 Susume bases its decision solely on the reply. It does not read or update TODOs, or verify files, commands, or other external results.
